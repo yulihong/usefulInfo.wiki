@@ -1,6 +1,6 @@
-Java Styles
-1. Google:
-https://google.github.io/styleguide/javaguide.html
+# Java Styles <br />
+1. Google: <br />
+https://google.github.io/styleguide/javaguide.html <br />
 
-2. Java:
+1. Java:<br />
 http://www.oracle.com/technetwork/java/codeconvtoc-136057.html
